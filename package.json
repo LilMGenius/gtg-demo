@@ -3,6 +3,12 @@
   "version": "0.10.0",
   "private": true,
   "description": "3D goalkeeper idle RPG. Three.js with a shared ranking API.",
+  "keywords": [
+    "football",
+    "game",
+    "goalkeeper",
+    "threejs"
+  ],
   "license": "UNLICENSED",
   "repository": {
     "type": "git",
